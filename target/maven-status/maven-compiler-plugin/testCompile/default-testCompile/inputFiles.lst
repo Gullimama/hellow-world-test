@@ -1,3 +1,3 @@
-/Users/guruprasad/projects/sdlc-automation/local-agent-ci/sample-app/src/test/java/com/example/sampleapp/web/HealthIntegrationTest.java
-/Users/guruprasad/projects/sdlc-automation/local-agent-ci/sample-app/src/test/java/com/example/sampleapp/web/HealthControllerTest.java
-/Users/guruprasad/projects/sdlc-automation/local-agent-ci/sample-app/src/test/java/com/example/sampleapp/SampleAppApplicationTest.java
+/Users/guruprasad/projects/sdlc-automation/test-workspace/hellow-world-tes/src/test/java/com/example/sampleapp/web/HealthControllerTest.java
+/Users/guruprasad/projects/sdlc-automation/test-workspace/hellow-world-tes/src/test/java/com/example/sampleapp/SampleAppApplicationTest.java
+/Users/guruprasad/projects/sdlc-automation/test-workspace/hellow-world-tes/src/test/java/com/example/sampleapp/web/HealthIntegrationTest.java
